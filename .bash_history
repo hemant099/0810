@@ -63,3 +63,32 @@ cd ..
 pwd
 cd ..
 sudo su -
+apt-get install git
+yum install git
+git version
+git init
+git status
+touch a.txt b.txt
+git ls-files
+git add .
+git commit -m "first commit"
+git status
+git ls-files
+ssh-genkey
+ssh-keygen
+cd ~/ .ssh
+cd ~/.ssh
+cat .ssh
+cat ssh
+ls -alrt
+cat id_rsa.pub
+cd ..
+ls
+git status
+git add .
+git commit -m "addd"
+git status
+git remote add origin git@github.com:hemant099/0810.git
+git remote -v
+git puch origin master
+git push origin master
